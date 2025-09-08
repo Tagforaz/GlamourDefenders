@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Tagforaz\\Desktop\\Pb306\\Lab 05.09.2025\\Lab 05.09.2025\\Lab 05.09.2025.csproj": {}
+    "C:\\Users\\Ravan Guliyev\\Desktop\\Teamworks\\GlamourDefenders\\Lab 05.09.2025\\Lab 05.09.2025.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Tagforaz\\Desktop\\Pb306\\Lab 05.09.2025\\Lab 05.09.2025\\Lab 05.09.2025.csproj": {
+    "C:\\Users\\Ravan Guliyev\\Desktop\\Teamworks\\GlamourDefenders\\Lab 05.09.2025\\Lab 05.09.2025.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\Lab 05.09.2025\\Lab 05.09.2025\\Lab 05.09.2025.csproj",
+        "projectUniqueName": "C:\\Users\\Ravan Guliyev\\Desktop\\Teamworks\\GlamourDefenders\\Lab 05.09.2025\\Lab 05.09.2025.csproj",
         "projectName": "Lab 05.09.2025",
-        "projectPath": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\Lab 05.09.2025\\Lab 05.09.2025\\Lab 05.09.2025.csproj",
-        "packagesPath": "C:\\Users\\Tagforaz\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\Lab 05.09.2025\\Lab 05.09.2025\\obj\\",
+        "projectPath": "C:\\Users\\Ravan Guliyev\\Desktop\\Teamworks\\GlamourDefenders\\Lab 05.09.2025\\Lab 05.09.2025.csproj",
+        "packagesPath": "C:\\Users\\Ravan Guliyev\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Ravan Guliyev\\Desktop\\Teamworks\\GlamourDefenders\\Lab 05.09.2025\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Tagforaz\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Ravan Guliyev\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -66,7 +66,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
